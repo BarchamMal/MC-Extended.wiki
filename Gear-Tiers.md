@@ -14,32 +14,235 @@ The tiers of of gear that MC-Extended adds are as follows:
 
 *Description: A malleable metal easy to smith. But just as it is easy to smith, it is easy to break.*
 
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
+
 ## Tin
 <img width="150" alt="Tin" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/8510a2e1-7674-4ef0-a061-30f1b35edaf9">
 
 *Description: A metal not as malleable as copper, but cheap and easily broken.*
+
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
 
 ## Bronze
 <img width="150" alt="Bronze" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/9be425cd-15bf-425a-be4a-d656bcb2b3a0">
 
 *Description: Not quite so malleable as copper, but not nearly as cheap and breakable as tin. Bronze is almost as strong as iron.*
 
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
+
 ## Ruby
 <img width="150" alt="Ruby Armor" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/e14ec12a-24bb-45e7-b98a-ac16eaed1558">
 
 *Description: Akin to diamond in beauty and strength. This gem is very hard. Sadly though, it can not be turned into netherite.*
+
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
 
 ## Sapphire
 <img width="150" alt="Sapphire" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/266fd71d-fb60-4146-a8ad-e46d8477e737">
 
 *Description: A deep blue, hard, icy gem, sapphire can be made into beautiful gear. Sadly though, it can not be turned into netherite.*
 
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
+
 ## Silver
 <img width="150" alt="Silver" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/82afa6eb-3b0a-47eb-8064-e77a722aa922">
 
 *Description: A metal more malleable than copper but not quite as malleable as gold. Silver makes good gear but can easily be broken*
 
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|182|4|
+|Chestplate|210|8|
+|Leggings|224|10|
+|Boots|154|4|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|11|1|
+|Hoe|1|4|
+|Pickaxe|6|2|
+|Shovel|7.5|1|
+|Sword|10|2|
+
+For Multiple:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|20|All|
+|Mining Level|6|Tools|
+|Speed|13|Tools|
+|Knockback Resistance|0.5|Armor|
+|Toughness|4| Armor |
+
 ## Corundum
 <img width="150" alt="Corundum Armor" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/f556d23d-b7cf-41ec-ab43-53d5942d0845">
 
 *Description: **Corundum**; a gem of pure power. It is not easy to get this gem, but when one does, one becomes extremely powerful.*
+
+### Stats
+
+For Armor:
+
+|Armor piece|Durability|Protection|
+|-|-|-|
+|Helmet|0|0|
+|Chestplate|0|0|
+|Leggings|0|0|
+|Boots|0|0|
+
+For Tools/Weapons:
+|Tool|Damage|Attack Speed|
+|-|-|-|
+|Axe|0|0|
+|Hoe|0|0|
+|Pickaxe|0|0|
+|Shovel|0|0|
+|Sword|0|0|
+
+For Multi:
+|Stat|Value|Type|
+|-|-|-|
+|Enchantability|0|All|
+|Mining Level|0|Tools|
+|Speed|0|Tools|
+|Knockback Resistance|0|Armor|
+|Toughness|0| Armor |
