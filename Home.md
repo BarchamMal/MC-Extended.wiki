@@ -4,7 +4,7 @@ MC-Extended aims to add to minecraft in a way so as to keep to the Vanilla feel.
 
 MC-Extended adds many new things to better your minecraft experience:
 - Entities: 4
-- Gear Levels: 7
+- Gear Tiers: 7
 - Villager Professions: 3
 - Food Families: 3
 
