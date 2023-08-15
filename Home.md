@@ -7,6 +7,8 @@ MC-Extended adds many new things to better your minecraft experience:
 - Gear Tiers: 7
 - Villager Professions: 3
 - Food Families: 3
+- Tasks: 15
+- Challenges: 4
 
 <img width="300" alt="Saph Lost copy" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/0a14b0ea-f234-44a0-a470-676071077c75">
 
