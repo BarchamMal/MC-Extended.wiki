@@ -1,1 +1,0 @@
-I hope this information will help you in playing MC-Extended!
