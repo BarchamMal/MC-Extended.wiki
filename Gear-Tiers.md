@@ -34,14 +34,15 @@ For Tools/Weapons:
 |Shovel|4.5|1|
 |Sword|6|1.6|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
 |Enchantability|25|All|
 |Mining Level|2|Tools|
 |Speed|4|Tools|
+|Durability|150|Tools|
 |Knockback Resistance|0.1|Armor|
-|Toughness|0| Armor |
+|Toughness|0|Armor|
 
 ## Tin
 <img width="150" alt="Tin" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/8510a2e1-7674-4ef0-a061-30f1b35edaf9">
@@ -68,14 +69,15 @@ For Tools/Weapons:
 |Shovel|4.5|1|
 |Sword|6|1.6|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
 |Enchantability|5|All|
 |Mining Level|2|Tools|
 |Speed|4|Tools|
+|Durability|150|Tools|
 |Knockback Resistance|0.1|Armor|
-|Toughness|0| Armor |
+|Toughness|0|Armor|
 
 ## Bronze
 <img width="150" alt="Bronze" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/9be425cd-15bf-425a-be4a-d656bcb2b3a0">
@@ -88,28 +90,29 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|130|2|
+|Chestplate|180|6|
+|Leggings|170|5|
+|Boots|150|2|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|8|0.9|
+|Hoe|1|5|
+|Pickaxe|4|1.5|
+|Shovel|7.5|1|
+|Sword|6|1.6|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
-|Knockback Resistance|0|Armor|
-|Toughness|0| Armor |
+|Enchantability|15|All|
+|Mining Level|2|Tools|
+|Speed|6|Tools|
+|Durability|230|Tools|
+|Knockback Resistance|0.075|Armor|
+|Toughness|0|Armor|
 
 ## Ruby
 <img width="150" alt="Ruby Armor" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/e14ec12a-24bb-45e7-b98a-ac16eaed1558">
@@ -122,28 +125,29 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|363|3|
+|Chestplate|528|8|
+|Leggings|495|6|
+|Boots|429|3|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|9|1|
+|Hoe|1|4|
+|Pickaxe|5|1.2|
+|Shovel|5.5|1|
+|Sword|7|1.6|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
+|Enchantability|15|All|
+|Mining Level|3|Tools|
+|Speed|8|Tools|
+|Durability|1561|Tools|
 |Knockback Resistance|0|Armor|
-|Toughness|0| Armor |
+|Toughness|2|Armor|
 
 ## Sapphire
 <img width="150" alt="Sapphire" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/266fd71d-fb60-4146-a8ad-e46d8477e737">
@@ -156,28 +160,29 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|363|3|
+|Chestplate|528|8|
+|Leggings|495|6|
+|Boots|429|3|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|9|1|
+|Hoe|1|4|
+|Pickaxe|5|1.2|
+|Shovel|5.5|1|
+|Sword|7|1.6|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
+|Enchantability|15|All|
+|Mining Level|3|Tools|
+|Speed|8|Tools|
+|Durability|1561|Tools|
 |Knockback Resistance|0|Armor|
-|Toughness|0| Armor |
+|Toughness|2|Armor|
 
 ## Silver
 <img width="150" alt="Silver" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/82afa6eb-3b0a-47eb-8064-e77a722aa922">
@@ -210,13 +215,14 @@ For Multiple:
 |Enchantability|20|All|
 |Mining Level|6|Tools|
 |Speed|13|Tools|
+|Durability|56|Tools|
 |Knockback Resistance|0.5|Armor|
-|Toughness|4| Armor |
+|Toughness|4|Armor|
 
 ## Corundum
 <img width="150" alt="Corundum Armor" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/f556d23d-b7cf-41ec-ab43-53d5942d0845">
 
-*Description: **Corundum**; a gem of pure power. It is not easy to get this gem, but when one does, one becomes extremely powerful.*
+*Description: **Corundum**; a gem of pure power. It is not easy to get this gem, but when one does, one can become extremely powerful.*
 
 ### Stats
 
@@ -224,25 +230,26 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|490|4|
+|Chestplate|730|8|
+|Leggings|670|10|
+|Boots|650|4|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|11|1|
+|Hoe|1|4|
+|Pickaxe|6|2|
+|Shovel|7.5|1|
+|Sword|10|2|
 
-For Multi:
+For Multiple:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
-|Knockback Resistance|0|Armor|
-|Toughness|0| Armor |
+|Enchantability|5|All|
+|Mining Level|6|Tools|
+|Speed|13|Tools|
+|Durability|2800|Tools|
+|Knockback Resistance|1.5|Armor|
+|Toughness|4|Armor|
