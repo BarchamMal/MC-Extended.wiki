@@ -20,27 +20,27 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|90|1|
+|Chestplate|170|5|
+|Leggings|150|4|
+|Boots|100|1|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|8|0.9|
+|Hoe|1|3|
+|Pickaxe|4|1.5|
+|Shovel|4.5|1|
+|Sword|6|1.6|
 
 For Multi:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
-|Knockback Resistance|0|Armor|
+|Enchantability|25|All|
+|Mining Level|2|Tools|
+|Speed|4|Tools|
+|Knockback Resistance|0.1|Armor|
 |Toughness|0| Armor |
 
 ## Tin
@@ -54,27 +54,27 @@ For Armor:
 
 |Armor piece|Durability|Protection|
 |-|-|-|
-|Helmet|0|0|
-|Chestplate|0|0|
-|Leggings|0|0|
-|Boots|0|0|
+|Helmet|90|1|
+|Chestplate|170|5|
+|Leggings|150|4|
+|Boots|100|1|
 
 For Tools/Weapons:
 |Tool|Damage|Attack Speed|
 |-|-|-|
-|Axe|0|0|
-|Hoe|0|0|
-|Pickaxe|0|0|
-|Shovel|0|0|
-|Sword|0|0|
+|Axe|8|0.9|
+|Hoe|1|3|
+|Pickaxe|4|1.5|
+|Shovel|4.5|1|
+|Sword|6|1.6|
 
 For Multi:
 |Stat|Value|Type|
 |-|-|-|
-|Enchantability|0|All|
-|Mining Level|0|Tools|
-|Speed|0|Tools|
-|Knockback Resistance|0|Armor|
+|Enchantability|5|All|
+|Mining Level|2|Tools|
+|Speed|4|Tools|
+|Knockback Resistance|0.1|Armor|
 |Toughness|0| Armor |
 
 ## Bronze
