@@ -1,4 +1,4 @@
-This mod adds several new entities. This page is dedicated to providing information about them.
+This mod adds several new entities. This page provides information about them.
 
 The entities this mod adds are as follows:
 - Ender Cube: A sort of Magma cube that lives in the end.
@@ -37,7 +37,7 @@ Ender Cubes attack Players, Iron Golems, Silver Golems, and do more damage than 
 Losts will spawn in swamps, jungles, and mangrove swamps.
 
 ### Behavior
-Lists act just like Strays.
+Losts act just like Strays.
 
 
 ### Drops
