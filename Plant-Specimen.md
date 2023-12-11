@@ -5,6 +5,7 @@ You're on a journey far, far from home. You find a cool looking flower and you w
 |<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/9639b48f-6ef7-46ad-84d5-eaac98792767 >|<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/903857ad-fbad-4846-aff1-b343963fe3f9>|<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/9639b48f-6ef7-46ad-84d5-eaac98792767>|
 |<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/b7a81066-3313-48db-8d89-03187a624c8d>|<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/9639b48f-6ef7-46ad-84d5-eaac98792767>|<img width="64" alt="" src=https://github.com/BarchamMal/MC-Extended/assets/115943779/b7a81066-3313-48db-8d89-03187a624c8d>|
 
+## Using Plant Specimen
 The steps to use Plant Specimen are as follows:
 
 1. Craft the Plant Specimen using the above recipe.
