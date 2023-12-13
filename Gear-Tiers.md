@@ -222,7 +222,7 @@ For Multiple:
 ## Corundum
 <img width="150" alt="Corundum Armor" src="https://github.com/BarchamMal/MC-Extended/assets/115943779/f556d23d-b7cf-41ec-ab43-53d5942d0845">
 
-*Description: **Corundum** is a extremely hard gem. It is not easy to make armor or tools or weapons with corundum... but then, it's not easy to break them either.*
+*Description: **Corundum** is an extremely hard gem. It is not easy to make armor or tools or weapons with corundum... but then, it's not easy to break them either.*
 
 ### Stats
 
