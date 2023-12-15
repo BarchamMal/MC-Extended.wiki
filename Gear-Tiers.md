@@ -1,3 +1,8 @@
+> [!Warning]
+> This page is outdated and needs updated.
+> The content in this page may be incorrect.
+
+
 MC-Extended adds many new gear tiers. In this page I will provide information about them.
 
 The tiers of of gear that MC-Extended adds are as follows:
