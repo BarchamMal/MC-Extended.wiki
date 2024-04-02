@@ -11,7 +11,7 @@ The steps to use Plant Specimen are as follows:
 1. Craft the Plant Specimen using the above recipe.
 2. Right-click (interact) with a flower while holding the Plant Specimen.
 3. Open your inventory and notice there is now a tooltip which is the name of the flower (FlowerType) which you interacted with.
-4. Right-click (interact) with some Short Grass. (with Dirt, Podzol, Short Grass, or other blocks of the Dirt tag underneath it)
+4. Right-click (interact) with some Short Grass. (with Dirt, Podzol, Grass Block, or other blocks of the Dirt tag underneath it)
 5. Notice that the Short Grass turns into FlowerType. (the flower which is named in the tooltip)
 > [!Important]
 > The FlowerType cannot be changed after it is set (Step 2) so choose your flower carefully.
